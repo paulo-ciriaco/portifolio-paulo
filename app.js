@@ -6,14 +6,14 @@ const portfolio = {
         "corTexto": "#f8fafc"
     },
     "perfil": {
-        "nome": "Seu Nome Aqui",
+        "nome": "Paulo Eduardo Ciriaco dos Santos",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "foto": "./assets/images.jpg",
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
+                "url": "https://github.com/paulo-ciriaco"
             },
             {
                 "rotulo": "LinkedIn",
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Sou estudante de tecnologia em transição para o desenvolvimento web, com foco na criação de interfaces limpas, responsivas e funcionais. Atualmente dedico-me a consolidar a minha base em HTML, CSS e JavaScript, aplicando conceitos de lógica de programação e consumo de APIs em projetos práticos. Procuro a minha primeira oportunidade na área para contribuir com soluções eficientes, aprender com equipas experientes e evoluir continuamente como programador."
         },
         {
             "id": "habilidades",
@@ -45,8 +45,8 @@ const portfolio = {
             "tipo": "cards",
             "itens": [
                 {
-                    "titulo": "Projeto Exemplo 1",
-                    "descricao": "Breve descrição do que o projeto faz e qual problema resolve.",
+                    "titulo": "Landing Page Responsiva",
+                    "descricao": "Página web desenvolvida com foco em semântica HTML5, estilização moderna com CSS3 (Flexbox/Grid) e adaptação total para dispositivos móveis.",
                     "tags": [
                         "HTML",
                         "CSS"
@@ -54,8 +54,8 @@ const portfolio = {
                     "link": "https://github.com"
                 },
                 {
-                    "titulo": "Projeto Exemplo 2",
-                    "descricao": "Outro projeto que você desenvolveu durante o curso ou por conta própria.",
+                    "titulo": "Consulta de Clima / Buscador de CEP",
+                    "descricao": "Aplicação interativa que consome uma API externa em tempo real para exibir dados dinâmicos no ecrã, utilizando manipulação do DOM e tratamento de erros em JavaScript.",
                     "tags": [
                         "JavaScript",
                         "API"
