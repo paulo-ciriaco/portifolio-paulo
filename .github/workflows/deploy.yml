@@ -31,8 +31,11 @@ jobs:
       - name: 3. Instalar Vercel CLI
         run: npm install --global vercel@latest
 
-      - name: 4. Build de Produção na Vercel
+      - name: 4. Baixar configurações da Vercel
+        run: vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: 5. Build de Produção na Vercel
         run: vercel build --prod --token=${{ secrets.VERCEL_TOKEN }}
 
-      - name: 5. Deploy na Vercel (CD)
+      - name: 6. Deploy na Vercel (CD)
         run: vercel deploy --prebuilt --prod --token=${{ secrets.VERCEL_TOKEN }}
